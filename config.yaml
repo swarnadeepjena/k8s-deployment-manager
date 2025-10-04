@@ -1,0 +1,5 @@
+namespace: default
+deployment_name: demo-app
+image: nginx:latest
+replicas: 2
+port: 80
